@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Alex Chen Photography</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Alex Chen</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"   onclick="closeMenu()">Home</a></li>
+      <li><a href="about.html"   class="active" onclick="closeMenu()">About</a></li>
+      <li><a href="gallery.html" onclick="closeMenu()">Work</a></li>
+      <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <p class="section-label">The Photographer</p>
+    <h1 class="page-title">About <em>Alex Chen</em></h1>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-image-wrap reveal">
+          <img
+            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?fit=crop&w=600&h=750&q=80"
+            alt="Alex Chen — photographer"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-text reveal">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">A lens on the world's<br>unguarded moments</h2>
+          <div class="divider"></div>
+          <p>
+            Based in San Francisco, I've spent over a decade wandering the spaces between grand events — the early-morning fog rolling across empty streets, the glow of a window at dusk, the unposed laughter at the edge of a frame.
+          </p>
+          <p>
+            My work spans editorial, portraiture, and landscape photography, with clients including <em>National Geographic</em>, <em>The New Yorker</em>, and boutique galleries across North America and Europe.
+          </p>
+          <p>
+            I shoot primarily on medium format film, believing that the deliberate pace it demands changes not just the photograph, but the photographer.
+          </p>
+
+          <div class="about-stats">
+            <div>
+              <div class="stat-num">12+</div>
+              <div class="stat-label">Years shooting</div>
+            </div>
+            <div>
+              <div class="stat-num">340+</div>
+              <div class="stat-label">Projects completed</div>
+            </div>
+            <div>
+              <div class="stat-num">24</div>
+              <div class="stat-label">Awards won</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Alex Chen</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span class="footer-copy">&copy; 2026 Alex Chen Photography. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

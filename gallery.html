@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work — Alex Chen Photography</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Alex Chen</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"   onclick="closeMenu()">Home</a></li>
+      <li><a href="about.html"   onclick="closeMenu()">About</a></li>
+      <li><a href="gallery.html" class="active" onclick="closeMenu()">Work</a></li>
+      <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <p class="section-label">Selected Work</p>
+    <h1 class="page-title"><em>Portfolio</em></h1>
+  </header>
+
+  <section id="gallery">
+    <div class="container">
+
+      <div class="gallery-header reveal">
+        <div>
+          <p class="section-label">2020 – 2026</p>
+          <h2 class="section-title">Featured Series</h2>
+          <div class="divider"></div>
+        </div>
+        <a href="contact.html" class="btn">Book a session</a>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?fit=crop&w=700&h=933&q=80" alt="Fog & Steel — San Francisco" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">Fog & Steel — San Francisco</span></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?fit=crop&w=700&h=700&q=80" alt="Unguarded — Studio Session" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">Unguarded — Studio Session</span></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?fit=crop&w=700&h=875&q=80" alt="High Desert — Utah" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">High Desert — Utah</span></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?fit=crop&w=700&h=933&q=80" alt="Night Market — Taipei" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">Night Market — Taipei</span></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?fit=crop&w=700&h=875&q=80" alt="Glass & Shadow — Tokyo" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">Glass & Shadow — Tokyo</span></div>
+        </div>
+
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?fit=crop&w=700&h=875&q=80" alt="In Between — Series III" loading="lazy" />
+          <div class="gallery-overlay"><span class="gallery-caption">In Between — Series III</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Alex Chen</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span class="footer-copy">&copy; 2026 Alex Chen Photography. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

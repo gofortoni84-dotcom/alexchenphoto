@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Chen — Photography</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Alex Chen</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"   class="active" onclick="closeMenu()">Home</a></li>
+      <li><a href="about.html"   onclick="closeMenu()">About</a></li>
+      <li><a href="gallery.html" onclick="closeMenu()">Work</a></li>
+      <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Fine Art &amp; Documentary Photography</p>
+      <h1 class="hero-title">Alex<br><em>Chen</em></h1>
+      <p class="hero-tagline">
+        Capturing the quiet moments between breaths — where light meets shadow and stories emerge from silence.
+      </p>
+      <a href="gallery.html" class="btn">View Portfolio</a>
+    </div>
+    <div class="hero-scroll">Scroll</div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">Alex Chen</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <span class="footer-copy">&copy; 2026 Alex Chen Photography. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
